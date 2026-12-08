@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+  "max_mean_kld": 0.05,
+  "min_same_top_pct": 85,
+  "max_vi_drop_pts": 5,
+  "why": "Giữ phân phối đầu ra gần bản gốc (mean KLD <= 0.05, top-1 >= 85%) và chấp nhận tụt tối đa 5 điểm % (~1-2/30 câu) trên tác vụ vận hành tiếng Việt."
 }
